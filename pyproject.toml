@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "muon-shampoo-second-order-opt"
+version = "0.1.0"
+description = "Muon Newton-Schulz orthogonalized momentum and Kronecker-factored Shampoo second-order optimizers in JAX."
+requires-python = ">=3.10"
+dependencies = [
+    "jax>=0.4.25",
+    "numpy>=1.26.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
